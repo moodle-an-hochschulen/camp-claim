@@ -1,0 +1,7 @@
+maintainers:
+- github: moodle-an-hochschulen
+  name: Moodle an Hochschulen e.V.
+- github: abias
+  name: Alexander Bias
+security-contact: security@moodle-an-hochschulen.de
+labels: [fully-free, donation-supported]
